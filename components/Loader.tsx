@@ -14,7 +14,7 @@ function Loader({}: Props) {
       className="h-[70vh] flex flex-col justify-center items-center overflow-hidden"
     >
       <div className="px-4 py-12">
-        <div className="rounded relative bg-white py-12">
+        <div className="rounded relative bg-purple-50 py-12">
           <div className="rounded-full bg-indigo-100 w-[177px] h-[177px] relative flex justify-center items-center mx-auto animate-spin">
             <svg
               className="absolute top-0 0 left-0"
@@ -29,7 +29,7 @@ function Loader({}: Props) {
                 fill="#FF5A5F"
               />
             </svg>
-            <div className="div rounded-full bg-white w-[150px] h-[150px]" />
+            <div className="div rounded-full bg-purple-50 w-[150px] h-[150px]" />
           </div>
           <p className="mt-6 font-medium text-gray-800 text-center animate-bounce text-xl">
             Loading ...

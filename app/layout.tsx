@@ -29,7 +29,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en">
-      <body className={font.className}>
+      <body className={`${font.className} bg-purple-50`}>
         <ClientOnly>
           <ToastContainerBar />
           <SearchModal />
